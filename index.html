@@ -1,11 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <h1>new</h1>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Recruitment Portal</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>Job Recruitment Portal</h1>
+        <p>Post and manage job opportunities from a clean, simple dashboard.</p>
+      </header>
+
+      <section class="panel">
+        <h2>Post a Job</h2>
+        <form id="jobForm" class="job-form">
+          <label>
+            Company Name
+            <input type="text" id="company" name="company" placeholder="Company Name" required />
+          </label>
+
+          <label>
+            Job Title
+            <input type="text" id="jobTitle" name="jobTitle" placeholder="Job Title" required />
+          </label>
+
+          <label>
+            Job Description
+            <textarea id="description" name="description" placeholder="Job Description" required></textarea>
+          </label>
+
+          <label>
+            Location
+            <input type="text" id="location" name="location" placeholder="Location" required />
+          </label>
+
+          <label>
+            Salary
+            <input type="text" id="salary" name="salary" placeholder="Salary" required />
+          </label>
+
+          <label>
+            Employment Type
+            <select id="employmentType" name="employmentType">
+              <option value="Full-time">Full-time</option>
+              <option value="Part-time">Part-time</option>
+              <option value="Internship">Internship</option>
+              <option value="Contract">Contract</option>
+            </select>
+          </label>
+
+          <label>
+            Deadline
+            <input type="date" id="deadline" name="deadline" />
+          </label>
+
+          <label>
+            Qualification
+            <input type="text" id="qualification" name="qualification" placeholder="Required Qualification" />
+          </label>
+
+          <button type="submit">Post Job</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Available Jobs</h2>
+          <span id="jobsCount">0 jobs</span>
+        </div>
+        <ul id="jobList" class="job-list"></ul>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
